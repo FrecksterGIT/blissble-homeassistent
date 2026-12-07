@@ -1,0 +1,31 @@
+{
+  "domain": "bliss_ble",
+  "name": "Bliss Smart Blinds (BLE)",
+  "bluetooth": [
+    {
+      "service_uuid": "00010203-0405-0607-0809-0a0b0c0d1910",
+      "connectable": true
+    },
+    {
+      "local_name": "HD1*",
+      "connectable": true
+    },
+    {
+      "local_name": "HD3*",
+      "connectable": true
+    }
+  ],
+  "codeowners": [
+    "@FrecksterGIT"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "bluetooth_adapters"
+  ],
+  "documentation": "https://github.com/FrecksterGIT/blissble-homeassistent",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/FrecksterGIT/blissble-homeassistent/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

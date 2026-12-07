@@ -1,0 +1,53 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "user": {
+        "description": "Choose the blind to set up. Only blinds that Home Assistant currently sees over Bluetooth are listed.",
+        "data": { "address": "Blind" }
+      },
+      "bluetooth_confirm": {
+        "description": "Set up {name}? Home Assistant will connect once to check that the blind answers."
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not connect to or log in to the blind. Make sure it is in Bluetooth range and not connected to the app."
+    },
+    "abort": {
+      "already_configured": "This blind is already set up.",
+      "no_devices_found": "No Bliss blinds found over Bluetooth.",
+      "not_supported": "This device is not a supported Bliss blind."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "invert": "Invert direction",
+          "motor_range": "Motor position range",
+          "poll_interval": "Status refresh interval",
+          "idle_disconnect": "Disconnect after idle"
+        },
+        "data_description": {
+          "invert": "Turn on if open and closed are swapped.",
+          "motor_range": "1000 for HD1300-class motors; 100 for motors that take a one-byte position.",
+          "poll_interval": "How often to connect and read position and battery. 0 disables periodic refresh (lowest battery use; changes from the remote or app are then only seen after the next command).",
+          "idle_disconnect": "Drop the Bluetooth link this long after the last command. 0 keeps it open (highest battery use)."
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "battery_state": {
+        "name": "Battery",
+        "state": {
+          "normal": "Normal",
+          "low": "Low",
+          "none": "No battery",
+          "unknown": "Unknown"
+        }
+      }
+    }
+  }
+}
